@@ -9,5 +9,7 @@
 #include <windows.h>
 #include <intrin.h>
 #include <iostream>
+#define DEFAULT_PAGE_SIZE 0x1000
 #endif
+
 

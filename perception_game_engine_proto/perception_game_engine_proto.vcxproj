@@ -90,6 +90,14 @@
   <ItemGroup>
     <ClInclude Include="interface_libs.h" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\debug_interface\debug_interface.vcxproj">
+      <Project>{116f5770-d302-44bf-994b-266226b0f53a}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\memory_management\memory_management.vcxproj">
+      <Project>{3f12b1a1-afbc-4f06-9a63-71f24181d594}</Project>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
     <Import Project="$(VCTargetsPath)\BuildCustomizations\marmasm.targets" />

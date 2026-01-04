@@ -1,3 +1,3 @@
 #pragma once
 
-void __init_debug_interface();
+#include "debug_interface/debug_interface.h"

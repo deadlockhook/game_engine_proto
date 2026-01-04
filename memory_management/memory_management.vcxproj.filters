@@ -18,12 +18,18 @@
     <ClCompile Include="malloc\p_malloc.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="malloc\os.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="api_wrapper.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="malloc\p_malloc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="malloc\os.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
