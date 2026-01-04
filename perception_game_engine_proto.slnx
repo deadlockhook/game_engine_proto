@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="debug_interface/debug_interface.vcxproj" Id="116f5770-d302-44bf-994b-266226b0f53a" />
+  <Project Path="memory_management/memory_management.vcxproj" Id="3f12b1a1-afbc-4f06-9a63-71f24181d594">
+    <Build Solution="*|x86" Project="false" />
+  </Project>
+  <Project Path="perception_game_engine_proto/perception_game_engine_proto.vcxproj" Id="1f42a033-4cc1-43de-9be9-363736a5f7e3">
+    <Build Solution="*|x86" Project="false" />
+  </Project>
+  <Project Path="shared/shared.vcxitems" Id="de48251b-d3f8-4ce1-8af0-e358f638ef4b" />
+</Solution>
